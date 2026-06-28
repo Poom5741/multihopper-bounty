@@ -1,0 +1,31 @@
+{
+  "name": "multihopper-bounty",
+  "version": "1.0.0",
+  "description": "MultiHopper Bug Bounty Test Harness",
+  "type": "module",
+  "scripts": {
+    "test:all": "tsx src/run-all.ts",
+    "test:flow-order": "tsx src/test-cases/01-flow-order.ts",
+    "test:signing": "tsx src/test-cases/02-signing.ts",
+    "test:broadcast": "tsx src/test-cases/03-broadcast-order.ts",
+    "test:idempotency": "tsx src/test-cases/04-idempotency.ts",
+    "test:resume": "tsx src/test-cases/05-resume.ts",
+    "test:error": "tsx src/test-cases/06-error-handling.ts",
+    "test:docs": "tsx src/test-cases/07-docs-gaps.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [],
+  "author": "Poom5741",
+  "license": "ISC",
+  "dependencies": {
+    "@solana/web3.js": "^1.98.4",
+    "bs58": "^6.0.0",
+    "uuid": "^14.0.1"
+  },
+  "devDependencies": {
+    "@types/bs58": "^4.0.4",
+    "@types/node": "^26.0.1",
+    "tsx": "^4.22.4",
+    "typescript": "^6.0.3"
+  }
+}
